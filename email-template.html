@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Real Estate Investment Guide</title>
+    <style>
+        /* Email-safe CSS */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f8f4ff;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.1);
+        }
+
+        .email-header {
+            background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .email-header h1 {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .email-header p {
+            color: #ffffff;
+            font-size: 16px;
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+
+        .email-body {
+            padding: 40px 30px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            color: #333333;
+            margin-bottom: 20px;
+        }
+
+        .main-content {
+            font-size: 16px;
+            color: #555555;
+            margin-bottom: 30px;
+        }
+
+        .download-section {
+            background: linear-gradient(135deg, #f8f4ff, #fff5f5);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 30px 0;
+            border: 2px solid rgba(139, 92, 246, 0.1);
+        }
+
+        .download-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+            color: #ffffff;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+        }
+
+        .download-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
+        }
+
+        .guide-preview {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .guide-preview h3 {
+            color: #8b5cf6;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .guide-preview ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .guide-preview li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f3f4f6;
+            color: #555555;
+        }
+
+        .guide-preview li:before {
+            content: "✓ ";
+            color: #8b5cf6;
+            font-weight: bold;
+        }
+
+        .guide-preview li:last-child {
+            border-bottom: none;
+        }
+
+        .bonus-section {
+            background: linear-gradient(135deg, #fef3c7, #fed7aa);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .bonus-section h3 {
+            color: #92400e;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .bonus-section p {
+            color: #78350f;
+            margin-bottom: 15px;
+        }
+
+        .next-steps {
+            background: #f9fafb;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .next-steps h3 {
+            color: #374151;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .next-steps ol {
+            color: #555555;
+            padding-left: 20px;
+        }
+
+        .next-steps li {
+            margin-bottom: 8px;
+        }
+
+        .email-footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .contact-info {
+            font-size: 14px;
+            color: #6b7280;
+            margin-top: 20px;
+        }
+
+        .unsubscribe {
+            font-size: 12px;
+            color: #9ca3af;
+            margin-top: 20px;
+        }
+
+        .unsubscribe a {
+            color: #8b5cf6;
+            text-decoration: none;
+        }
+
+        /* Mobile responsiveness */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                margin: 10px;
+                border-radius: 8px;
+            }
+            
+            .email-body {
+                padding: 20px 15px;
+            }
+            
+            .download-section {
+                padding: 20px 15px;
+            }
+            
+            .email-header h1 {
+                font-size: 24px;
+            }
+            
+            .download-button {
+                padding: 12px 25px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <h1>🏠 Your Real Estate Guide is Here!</h1>
+            <p>Everything you need to start building wealth through real estate</p>
+        </div>
+
+        <div class="email-body">
+            <div class="greeting">
+                Hi [First Name],
+            </div>
+
+            <div class="main-content">
+                <p>Thank you for downloading our comprehensive Real Estate Investment Guide! You're about to discover the same strategies that have helped thousands of investors build substantial wealth through real estate.</p>
+                
+                <p>This isn't just another generic guide – it's a complete roadmap based on real-world experience and proven results.</p>
+            </div>
+
+            <div class="download-section">
+                <h2 style="color: #8b5cf6; margin-bottom: 15px;">📥 Download Your Guide Now</h2>
+                <p style="margin-bottom: 20px;">Click the button below to access your free 47-page guide:</p>
+                <a href="#" class="download-button">Download Free Guide (PDF)</a>
+                <p style="font-size: 14px; color: #6b7280; margin-top: 15px;">
+                    <strong>File size:</strong> 2.3 MB | <strong>Pages:</strong> 47 | <strong>Format:</strong> PDF
+                </p>
+            </div>
+
+            <div class="guide-preview">
+                <h3>📋 What's Inside Your Guide:</h3>
+                <ul>
+                    <li>The 7 Most Profitable Real Estate Investment Strategies</li>
+                    <li>How to Analyze Any Property in Under 10 Minutes</li>
+                    <li>Financing Options Most Investors Don't Know About</li>
+                    <li>Tax Strategies That Can Save You Thousands</li>
+                    <li>Market Research Tools and Templates</li>
+                    <li>Step-by-Step Property Evaluation Checklist</li>
+                    <li>Common Mistakes That Cost Investors Big Money</li>
+                    <li>Building Your Real Estate Investment Team</li>
+                </ul>
+            </div>
+
+            <div class="bonus-section">
+                <h3>🎁 Exclusive Bonus Inside!</h3>
+                <p>As a special thank you, we've included our <strong>"Property Analysis Spreadsheet"</strong> – a $97 value that automatically calculates cash flow, ROI, and helps you make smart investment decisions.</p>
+                <p><strong>This bonus is only available to guide downloaders!</strong></p>
+            </div>
+
+            <div class="next-steps">
+                <h3>🚀 Your Next Steps:</h3>
+                <ol>
+                    <li><strong>Download the guide</strong> and save it to your device</li>
+                    <li><strong>Read Chapter 1</strong> to understand the foundation</li>
+                    <li><strong>Use the templates</strong> to analyze your first property</li>
+                    <li><strong>Join our community</strong> for ongoing support and tips</li>
+                </ol>
+            </div>
+
+            <div class="main-content">
+                <p><strong>Questions?</strong> Simply reply to this email – I personally read and respond to every message.</p>
+                
+                <p>Here's to your real estate success!</p>
+                
+                <p style="margin-top: 30px;">
+                    Best regards,<br>
+                    <strong>The PropertyPro Team</strong><br>
+                    <em>Your Real Estate Investment Partners</em>
+                </p>
+            </div>
+        </div>
+
+        <div class="email-footer">
+            <div class="contact-info">
+                <p><strong>PropertyPro Real Estate</strong></p>
+                <p>📧 support@propertypro.com | 📞 (555) 123-4567</p>
+                <p>🏢 123 Investment Ave, Suite 100, Real Estate City, RC 12345</p>
+            </div>
+
+            <div class="unsubscribe">
+                <p>You received this email because you requested our Real Estate Investment Guide.</p>
+                <p><a href="#">Unsubscribe</a> | <a href="#">Update Preferences</a> | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
